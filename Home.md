@@ -10,12 +10,18 @@ The project is a game based on graph theory and implentation of it's algorithms.
  V′⊆V
   E′⊆E
   By the list we know how to map agent(s) to the graph(s).
+  
   ### case of one connected component
  In case of exactly one connected components the algorithm breaks the graph into n (equals the number of agents). Each component is a responsibility for an agent. In this particular way of game, we promise efficiency by not sending two agents to the same pokemon as target and minimize the area of catching pokemon for every agent.
 ### case of more than one connected component
 In case of more than one connected components we are constrained to the connected components that each of them is represented by a graph.
 We want to allocate the most agents to the graph with the most nodes and the one with the least node just one agent.
   
+  ###  Choosing a destination algorithm
+  How an agent knows where to go at any time?
+  First, a destination for an edge is considered as a destinated edge with the highest edge value for it.
+Edge value is the total value of pokemons on it as a function with the path from the agent to the edge. The path is calculated with  Dijkstra's shortestpath algorithm. Every edge is been inserted into a PriorityQueue and has it's own edge value for each agent. For every move of the game, an edge is been polled from the PriorityQueue for every agent and send it to the edge as destination.
+When the game is initialized the agents are located on the most value edge for each one in order to gain the highest grade at the beginning.
 ## Game Screen Details
 ### Observable details
 ![enter image description here](https://i.ibb.co/JyVJLbx/Final-Screen-Shot.jpg)
