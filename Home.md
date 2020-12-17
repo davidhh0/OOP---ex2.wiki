@@ -3,9 +3,6 @@
 ![Main photo](https://i.ibb.co/xGsyV83/Pok-mon-Logo-Gotta-catch-em-all.png)
 The project is a game based on graph theory and implentation of it's algorithms. The main purpose of the game is getting the highest score by catching as most as possible pokemons considering the value of each one.
 
-## How to play ?
-
- - Clone the project
  ## Game algorithm
  Let G=(V,E) be the the graph in some scenario and n the number of agents.
  The first thing the game does is determine how many connected components are in G by DFS through it. The operation returns us list of connected graphs where each graph G′=(V′,E′): 
@@ -18,15 +15,28 @@ The project is a game based on graph theory and implentation of it's algorithms.
 In case of more than one connected components we are constrained to the connected components that each of them is represented by a graph.
 We want to allocate the most agents to the graph with the most nodes and the one with the least node just one agent.
   
+## Game Screen Details
+### Observable details
+![enter image description here](https://i.ibb.co/JyVJLbx/Final-Screen-Shot.jpg)
+Arena:
+ 1. Time to end - time in second until the game is over.
+ 2. Number of agents - total number of agents in the chosen scenario.
+ 3. Number of pokemons - total number of pokemons at any moment in the chosen scenario.
+ 4. Logged in ID - the number id which has been logged into the game.
+ 5. Total value - total value (grade) of the game at any moment.
+Agents:
+	Details about every agents at any time -
+	 (id of the agents),(current speed),(value gained for the specific agent)
+	 
 
-## Icons dictionary
-### Pokemon values
+### Icons dictionary
+#### Pokemon values
  1. ![less than 6](https://i.ibb.co/ZXFQZgH/2.png) range [0 - 6)
  2. ![6 - 9](https://i.ibb.co/9vzgvfc/3.png) range [6 - 9)
  3. ![exactly 9](https://i.ibb.co/3mM0yZb/4.png)  9
  4. ![10-13](https://i.ibb.co/kM4zpmt/5.png) range [10,13)
  5. ![13+](https://i.ibb.co/tZFQxF9/1.png) 13+
-### Agent speeds
+#### Agent speeds
  1. ![minimum](https://i.ibb.co/xhQByXT/p1.png) Slow
  2. ![medium](https://i.ibb.co/7RZRNDh/p2.png) Medium
  3. ![Fast](https://i.ibb.co/K78rztD/p5.png) Fast
