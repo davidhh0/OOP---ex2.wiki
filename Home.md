@@ -47,3 +47,8 @@ Agents:
  1. ![minimum](https://i.ibb.co/xhQByXT/p1.png) Slow
  2. ![medium](https://i.ibb.co/7RZRNDh/p2.png) Medium
  3. ![Fast](https://i.ibb.co/K78rztD/p5.png) Fast
+
+
+## Table scores for each scenario
+Here's a table scores for [0;23] scenarios:
+![Table scores](https://i.ibb.co/4fSnpGB/all-the-scenarios.jpg)
