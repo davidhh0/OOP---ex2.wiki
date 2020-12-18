@@ -51,4 +51,6 @@ Agents:
 
 ## Table scores for each scenario
 Here's a table scores for [0;23] scenarios:
+
+
 ![Table scores](https://i.ibb.co/4fSnpGB/all-the-scenarios.jpg)
